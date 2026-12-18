@@ -1,16 +1,28 @@
-## Hi there 👋
+# Arash Azhang
 
-<!--
-**arashazhang/arashazhang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mechanical and manufacturing engineer** | Aerospace · Biomedical · Advanced manufacturing
 
-Here are some ideas to get you started:
+I have 12+ years of experience across aerospace, biomedical devices and advanced manufacturing. My specialism is **wire arc additive manufacturing (WAAM)**, **finite element analysis (FEA)** and **residual stress**: predicting, measuring and controlling the distortion and stress that limit metal AM parts in service.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build software tools that make engineering assessments faster, more transparent and easier to repeat.
+
+## Focus areas
+
+- **Additive manufacturing:** WAAM process development, deposition strategy, distortion control
+- **Simulation:** thermo-mechanical FEA, residual stress prediction, validation against measurement
+- **Structural integrity:** fracture and fatigue assessment of flawed components
+- **Engineering software:** interactive, browser-based calculation and visualisation tools
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| [my-engineering-tools](https://github.com/arashazhang/my-engineering-tools) | Interactive fracture and fatigue crack growth assessment based on the BS 7910 failure assessment diagram approach |
+
+## Education
+
+- **MSc, Cranfield University:** Distinction and Course Director's Prize
+
+## Elsewhere
+
+- Website: [arashazhang.com](https://arashazhang.com)
