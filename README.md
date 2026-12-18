@@ -17,6 +17,7 @@ I build software tools that make engineering assessments faster, more transparen
 
 | Project | What it does |
 |---|---|
+| [engineering-unit-converter](https://github.com/arashazhang/engineering-unit-converter) | Offline, installable unit converter and quick-check calculators for mechanical engineering, FEA and additive manufacturing ([open the app](https://arashazhang.github.io/engineering-unit-converter/)) |
 | [my-engineering-tools](https://github.com/arashazhang/my-engineering-tools) | Interactive fracture and fatigue crack growth assessment based on the BS 7910 failure assessment diagram approach |
 
 ## Education
